@@ -19,7 +19,7 @@ Table headers are the destination fields, the second row is the source data or a
 
 | StudentTestScoreDcid  | Benchmark  |
 | :---------: |:----------:|
-| `getMatchingStudentTestScore(Student Primary ID,School Year,Composite Score,PS.TEST.ID)` | Benchmark |
+| `getMatchingStudentTestScore(Student Primary ID,School Year,Composite Score,PS.TEST.ID)` -> studentTestScoreDcid | Benchmark |
 
 ## ALPHASCORE
 `Dibels` test results get sent up in the state reports, so the score must be stored in the `PS.StudentTestScore.ALPHASCORE` field.
