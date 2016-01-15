@@ -4,3 +4,4 @@ This wiki is home to a description the design and data schema of the `test-forge
 
 ### Design Documents
 [End of Levels](https://github.com/IronCountySchoolDistrict/test-forge/wiki/End-of-Levels)
+[Other tests](https://github.com/IronCountySchoolDistrict/test-forge/wiki/Other-tests)
