@@ -2,6 +2,8 @@
 * CRT and SAGE are both EOL (End of Levels) tests, so we'll file both tests' results within the same grouping of tests -- namely, the tests that follow the pattern: `EOL - ${testType}` where `testType` is the type of EOL test (eg., `EOL - 5th Grade Science` or `EOL - Algebra I`). 
 * Note that at the time of this writing, the `SAGE` tests are on their way out and will be replaced at some point by a new EOL test. The replacement EOL test will also be saved in the test records that match the pattern `EOL - ${testType}`.
 * `CRT` and `SAGE` test data will not be sent up in the state report, so the test scores can be saved in the `StudentTestScore` field that makes the most sense (`NUMSCORE` vs `PERCENTSCORE` vs `ALPHASCORE`).
+* EOL test results are generally grouped by the EOL test name (eg., `CRT`, `SAGE`, etc). However, PowerSchool groups them by individual test type (eg., `EOL - Algebra I`, etc), so the data source to destination map can be considered 1-to-Many (One data source to many output csv files -- one for each "individual test type")
+* Because the `CRT` data source was a separate database, we can be sure of which PowerSchool tests it refers to: EOL. However, since `SAGE`'s data source is a text file, we have to use `detector.js` to determine if the source text file is a `SAGE` file. If `detector.js` determines it is a `SAGE` test, assume that any data found within it could correspond to any of the PowerSchool `test` matching the pattern `EOL - ${testType}`.
 
 ## Data Transformations
 This section describes the data transformations that will be performed by `test-forge` that will result in `csv` files that can be easily imported into PowerSchool.
