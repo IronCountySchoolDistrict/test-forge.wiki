@@ -9,7 +9,7 @@ Table headers are the destination fields, the second row is the source data or a
 ### Test Results
 | Test Date  | Student Id  | Student Number | Grade Level | Composite Score Alpha |
 | :---------: |:----------:| :-------------:|:-----------:|:---------------------:|
-| Defined in config.json   | `Student Primary ID` -> `PS.STUDENTS.ID` | `ssid` -> `PS.STUDENTS.ID` | Grade Level | Composite Score |
+| Defined in config.json   | `Student Primary ID` -> `PS.STUDENTS.ID` | `Student Primary ID` | Grade Level | Composite Score |
 
 ### Proficiency
 **getMatchingStudentTestScore** assumes that only one `PS.STUDENTTESTSCORE` record can be present for a given `Student Primary ID (PS.StudentNumber)`, `School Year`, `Composite Score`, and `PS.TEST.ID`. If a student takes the same test (
