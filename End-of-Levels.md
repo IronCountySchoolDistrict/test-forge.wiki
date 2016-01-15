@@ -1,4 +1,4 @@
-## CRT and SAGE
+# CRT and SAGE
 CRT and SAGE are both EOL (End of Levels) tests, so we'll file both tests' results within the same grouping of tests. Within Powerschool, the `TEST.NAME` fields will follow the following pattern: `EOL - ${testType}` (eg., `EOL - 5th Grade Science` or `EOL - Algebra I`).
 
 ## Math Tests
