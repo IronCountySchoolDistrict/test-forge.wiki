@@ -1,5 +1,5 @@
 ## Dibels
-The `Dibels` test (aka `Reading on Grade Level`, hereafter referred to `ROGL`) is a reading test that is taken three times per year. These three tests are split into three different tests: `ROGL - Begin Year`, `ROGL - Mid Year` and `ROGL - End Year`.
+The `Dibels` test (aka `Reading on Grade Level`, hereafter referred to as `ROGL`) is a reading test that is taken three times per year. These three tests are split into three different tests: `ROGL - Begin Year`, `ROGL - Mid Year` and `ROGL - End Year`.
 
 ## Data Transformations
 This section describes the data transformations that will be performed by `test-forge` that will result in `csv` files that can be easily imported into PowerSchool.
