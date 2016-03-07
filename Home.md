@@ -11,7 +11,7 @@ Test Forge uses [RxJS](https://github.com/Reactive-Extensions/RxJS) to create a 
 
 ## Installation
 1. Install [NodeJS](https://nodejs.org/en/download/)
-2. Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-097480.html)
+2. Install [Oracle Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-097480.html) by following [this guide](https://github.com/oracle/node-oracledb/blob/master/INSTALL.md#-531-install-instant-client-in-opt)
 3. Install Test Forge using `npm`
 ```
 npm install -g test-forge
